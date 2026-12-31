@@ -4,18 +4,6 @@
 #include <vector>
 #include <chrono>
 
-//Eyyow
-//Eyyow
-//Eyyow
-//Eyyow
-//Eyyow
-//Eyyow
-//Yo King
-//Yo King
-//Yo King
-//Yo King
-
-
 // category
 const std::string categories[] = {"Makanan dan Minuman", "Tagihan", "Hiburan", "Pendidikan"};
 
