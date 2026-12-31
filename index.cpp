@@ -2,7 +2,6 @@
 #include <string>
 #include <cctype>
 #include <vector>
-#include <chrono>
 
 // category
 const std::string categories[] = {"Makanan dan Minuman", "Tagihan", "Hiburan", "Pendidikan"};
